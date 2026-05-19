@@ -1,25 +1,25 @@
 class Difiko < Formula
   desc "Keyboard-driven TUI for reviewing local git PRs"
   homepage "https://github.com/lnenad/difiko"
-  version "0.1.3"
+  version "0.1.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/lnenad/difiko/releases/download/v0.1.3/difiko-aarch64-apple-darwin.tar.xz"
-      sha256 "87f9a88df3e0fb46ae206b54ffa47ffdf0d02c59fa8bfc0ef897d503184cf003"
+      url "https://github.com/lnenad/difiko/releases/download/v0.1.4/difiko-aarch64-apple-darwin.tar.xz"
+      sha256 "c29eff45164417ef9e7b8c3dfff35393ee3608fca2ede9b54bcb5db502d5a3ed"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/lnenad/difiko/releases/download/v0.1.3/difiko-x86_64-apple-darwin.tar.xz"
-      sha256 "fb639ff045beb94fb7ebac8ad093c14e796e52c1d5741a728c11e0e804113842"
+      url "https://github.com/lnenad/difiko/releases/download/v0.1.4/difiko-x86_64-apple-darwin.tar.xz"
+      sha256 "bbfc6913a42610867df70504ebab9a7b396326c097ac2ade9263e6e3ab43be16"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/lnenad/difiko/releases/download/v0.1.3/difiko-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "5cd1a02ecd719fabf67aaea1b41e6d016c7b0cea7de9be0ef9da75de238944e9"
+      url "https://github.com/lnenad/difiko/releases/download/v0.1.4/difiko-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "03193b82c2fbea5ed26f045a23c19ae86ee1d427aacd542a139ff4d4d29d90e0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/lnenad/difiko/releases/download/v0.1.3/difiko-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "bb48331b53cb8e57cfb2a8870e9e37e043ebf45657b7924005c6fffaaebf800c"
+      url "https://github.com/lnenad/difiko/releases/download/v0.1.4/difiko-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "d8e32570aec1ccad9041488604f49892e9bfa91cace4abb488742903d2c02be8"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
